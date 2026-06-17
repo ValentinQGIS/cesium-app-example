@@ -9,8 +9,4 @@ export default defineConfig({
     cesium()
   ],
 
-  build: {
-    assetsDir: "assets"
-  }
-
 });
