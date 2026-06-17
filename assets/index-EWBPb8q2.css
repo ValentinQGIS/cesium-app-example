@@ -1,0 +1,1 @@
+body{margin:0}#cesiumContainer{background:gray;width:100%;height:100vh}#cesiumContainer html,#cesiumContainer body,#cesiumContainer #cesiumContainer{width:100%;height:100%;margin:0;padding:0;overflow:hidden}#cesiumContainer #toolbar{z-index:1000;background:#fff;border:1px solid #ccc;border-radius:4px;padding:10px;position:absolute;top:10px;left:10px}
