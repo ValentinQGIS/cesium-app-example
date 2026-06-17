@@ -6,6 +6,10 @@ on:
       - main
 
 
+permissions:
+  contents: write
+
+
 jobs:
 
   build:
@@ -22,10 +26,10 @@ jobs:
     - name: Setup Node
       uses: actions/setup-node@v4
       with:
-        node-version: 20
+        node-version: 22
 
 
-    - name: Install
+    - name: Install dependencies
       run: npm install
 
 
@@ -34,7 +38,7 @@ jobs:
 
 
     - name: Deploy
-      uses: peaceiris/actions-gh-pages@v3
+      uses: peaceiris/actions-gh-pages@v4
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
         publish_dir: ./dist
